@@ -29,5 +29,11 @@ cd ~/Downloads
 ./QGroundControl-x86_64.AppImage
 
 
+
+
+
+
+
+
 https://github.com/user-attachments/assets/ee8c698e-c669-4333-9f68-0834b109935e
 
